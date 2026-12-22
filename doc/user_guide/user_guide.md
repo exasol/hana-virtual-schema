@@ -138,3 +138,4 @@ For now, it is always a current date. Example: 10:30:25 will be 27.06.2019 10:30
 | 3.0.1                  | hanaexpress:2.00.082.00.20250528.1 | ngdbc-2.25.9.jar        |
 | 4.0.0                  | hanaexpress:2.00.088.00.20251110.1 | ngdbc-2.28.7.jar        |
 | 4.0.1                  | hanaexpress:2.00.088.00.20251110.1 | ngdbc-2.29.7.jar        |
+| 5.0.0                  | hanaexpress:2.00.089.06.20261109.1 | ngdbc-2.31.8.jar        |
