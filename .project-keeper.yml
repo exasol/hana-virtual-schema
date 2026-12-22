@@ -4,12 +4,12 @@ sources:
     modules:
       - jar_artifact
       - integration_tests
+      - mockito_agent
 build:
-  runnerOs: ubuntu-24.04
   freeDiskSpace: true
   exasolDbVersions:
     - "2026.1.2" # Latest version
-    - "2025.1.16" # Latest LTS version
+    - "2025.1.17" # Latest LTS version
   workflows:
     - name: ci-build.yml
       stepCustomizations:
