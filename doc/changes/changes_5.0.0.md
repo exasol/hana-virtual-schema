@@ -1,12 +1,19 @@
-# Virtual Schema for SAP Hana 5.0.0, released 2026-??-??
+# Virtual Schema for SAP Hana 5.0.0, released 2026-12-22
 
-Code name:
+Code name: Yasson and Commons Codec security fixes
 
 ## Summary
 
-## Features
+This update fixes two vulnerabilities in test dependencies.
 
-* ISSUE_NUMBER: description
+## Breaking Changes
+
+This project requires Java 17 for building and running.
+
+## Security
+
+* CVE-2026-132043 (formatted-number parsing race condition) in dependency `org.eclipse:yasson:jar:3.0.4:test` remains to be fixed.
+* CVE-2026-119078 (misleading key-derivation documentation) in dependency `commons-codec:commons-codec:jar:1.19.0:test` remains to be fixed.
 
 ## Dependency Updates
 
