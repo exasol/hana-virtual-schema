@@ -12,8 +12,9 @@ This project requires Java 17 for building and running.
 
 ## Security
 
-* CVE-2026-132043 (formatted-number parsing race condition) in dependency `org.eclipse:yasson:jar:3.0.4:test` remains to be fixed.
-* CVE-2026-119078 (misleading key-derivation documentation) in dependency `commons-codec:commons-codec:jar:1.19.0:test` remains to be fixed.
+* #61: Fixed CVE-2026-116486 in `org.objenesis:objenesis:jar:3.3:compile`
+* Fixed CVE-2026-132043 (formatted-number parsing race condition) in dependency `org.eclipse:yasson:jar:3.0.4:test`
+* Fixed CVE-2026-119078 (misleading key-derivation documentation) in dependency `commons-codec:commons-codec:jar:1.19.0:test`
 
 ## Dependency Updates
 
