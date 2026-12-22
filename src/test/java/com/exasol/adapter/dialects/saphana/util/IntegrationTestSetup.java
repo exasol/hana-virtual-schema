@@ -33,6 +33,7 @@ public class IntegrationTestSetup implements AutoCloseable {
     private int virtualSchemaCounter = 0;
     private int hanaSchemaCounter = 0;
 
+    @SuppressWarnings("this-escape")
     public IntegrationTestSetup(final HanaContainer hana, final ExasolContainer exasol)
             throws NoDriverFoundException, SQLException {
         this.hanaContainer = hana;

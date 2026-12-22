@@ -26,6 +26,7 @@ public class HanaContainer extends JdbcDatabaseContainer<HanaContainer> {
     private static final String USERNAME = "SYSTEM";
     private static final String PASSWORD = "HXEHana1";
 
+    @SuppressWarnings("this-escape")
     public HanaContainer(final String imageVersion) {
         super(DockerImageName.parse("saplabs/hanaexpress:" + imageVersion));
         addExposedPorts(SYSTEM_PORT, TENANT_PORT);
